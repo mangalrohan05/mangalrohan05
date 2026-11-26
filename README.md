@@ -53,7 +53,7 @@ Currently at **Wepitch** as an AI Engineer, working on a counterfeit product det
 | Project | What it does | Stack | Status |
 |---|---|---|---|
 | [**AI LMS**](https://github.com/mangalrohan05/AI_Learning_Mgmt) | Full-stack AI Learning Platform — RAG chat, background quiz gen (1–25 MCQs), Groq audio transcription, study planner, assignment grader | Next.js 15 · Express · Prisma · pgvector · Gemini · Groq · Clerk | ✅ [Live](https://ai-learning-mgmt.vercel.app) |
-| [**Authentiq**] | End-to-end counterfeit product detection pipeline — visual similarity, logo extraction, OCR verification | OpenCLIP · YOLOv8 · EasyOCR · FastAPI · asyncio | 🔨 Active · `Confidential` |
+| [**Authentiq**] | End-to-end counterfeit product detection pipeline — visual similarity, logo extraction, OCR verification | OpenCLIP · YOLOv8 · EasyOCR · FastAPI · asyncio | ✅ Complete · `Confidential` |
 | [**ChatLens**](https://github.com/mangalrohan05) | WhatsApp chat analyser — sentiment, activity heatmaps, per-user NLP breakdowns | Python · React · Flask · Recharts | ✅ Complete |
 | [**NeuroSign**](https://github.com/mangalrohan05) | Real-time hand sign recognition via webcam using CNN + landmark detection | TensorFlow · MediaPipe · CNN | 🔨 Active |
 | [**Fake News Detector**](https://github.com/mangalrohan05/fake-news-detector) | Supervised text classifier to detect misleading content — DistilBERT fine-tuned with live retrieval (RAG + Gnews) | DistilBERT · Scikit-learn · gnews | ✅ Complete |
