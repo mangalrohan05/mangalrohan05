@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=400&size=15&duration=2800&pause=1000&color=00C8FF&center=true&vCenter=true&width=650&lines=Building+AI+pipelines+%7C+Computer+Vision+%7C+NLP;OpenCLIP+%C2%B7+YOLOv8+%C2%B7+DistilBERT+%C2%B7+FastAPI;Counterfeit+Detection+%C2%B7+Text+Classification+%C2%B7+Gesture+AI;Full+Stack+%E2%86%92+AI+Engineer+in+progress+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=400&size=15&duration=2800&pause=1000&color=00C8FF&center=true&vCenter=true&width=650&lines=Building+AI+pipelines+%7C+Computer+Vision+%7C+NLP;Full-Stack+AI+%C2%B7+RAG+%C2%B7+pgvector+%C2%B7+Next.js+15+%C2%B7+LLMs;OpenCLIP+%C2%B7+YOLOv8+%C2%B7+DistilBERT+%C2%B7+FastAPI;Counterfeit+Detection+%C2%B7+Text+Classification+%C2%B7+Gesture+AI;Full+Stack+%E2%86%92+AI+Engineer+in+progress+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -52,6 +52,7 @@ Currently at **Wepitch** as an AI Engineer, working on a counterfeit product det
 
 | Project | What it does | Stack | Status |
 |---|---|---|---|
+| [**AI LMS**](https://github.com/mangalrohan05/AI_Learning_Mgmt) | Full-stack AI Learning Platform — RAG chat, background quiz gen (1–25 MCQs), Groq audio transcription, study planner, assignment grader | Next.js 15 · Express · Prisma · pgvector · Gemini · Groq · Clerk | ✅ [Live](https://ai-learning-mgmt.vercel.app) |
 | [**Authentiq**] | End-to-end counterfeit product detection pipeline — visual similarity, logo extraction, OCR verification | OpenCLIP · YOLOv8 · EasyOCR · FastAPI · asyncio | 🔨 Active · `Confidential` |
 | [**ChatLens**](https://github.com/mangalrohan05) | WhatsApp chat analyser — sentiment, activity heatmaps, per-user NLP breakdowns | Python · React · Flask · Recharts | ✅ Complete |
 | [**NeuroSign**](https://github.com/mangalrohan05) | Real-time hand sign recognition via webcam using CNN + landmark detection | TensorFlow · MediaPipe · CNN | 🔨 Active |
@@ -88,19 +89,24 @@ Currently at **Wepitch** as an AI Engineer, working on a counterfeit product det
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
 **Frontend**
 &nbsp;
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 **Databases & Tools**
 &nbsp;
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ---
 
